@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sleep Quality Check</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- INFO -->
+    <div class="info">
+        <h3>Tentang Sistem</h3>
+        <p>
+            Banyak orang memiliki pola tidur yang tidak teratur akibat aktivitas dan penggunaan gadget.
+            Hal ini dapat mempengaruhi kesehatan dan produktivitas sehari-hari.
+        </p>
+        <p>
+            Sistem ini membantu Anda mengecek kualitas tidur secara sederhana dan memberikan saran perbaikan.
+        </p>
+    </div>
+
+    <!-- MAIN CARD -->
+    <div class="box">
+
+        <h2>Sleep Quality Check</h2>
+
+        <div id="progress"></div>
+        <div id="pertanyaan"></div>
+
+        <div id="result" style="display:none;">
+            <p id="output"></p>
+            <button onclick="location.reload()">Coba Lagi</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
